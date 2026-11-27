@@ -1,0 +1,10 @@
+[project]
+name = "escrow"
+version = "0.1.0"
+description = "Threshold key escrow exercises"
+requires-python = ">=3.9"
+dependencies = []
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
